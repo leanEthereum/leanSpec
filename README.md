@@ -1,5 +1,10 @@
 # Lean Ethereum Specifications
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> The Lean Ethereum specifications continue in [EthLib](https://github.com/ethereum/EthLib), the Lean 4 specification library of Ethereum.
+> Please open new issues and pull requests there.
+
 The Lean Ethereum protocol specifications and cryptographic subspecifications.
 
 > **🐳 Running with Docker?** Skip the setup and jump to [DOCKER_QUICKSTART.md](DOCKER_QUICKSTART.md) for containerized deployment examples.
